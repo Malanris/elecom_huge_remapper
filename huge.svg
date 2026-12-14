@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="354" viewBox="0 0 320 354">
+<defs>
+ <linearGradient id="shell" x1=".82" y1=".12" x2=".36" y2=".86">
+  <stop stop-color="#a5a6ae"/><stop offset=".22" stop-color="#62636c"/><stop offset=".52" stop-color="#34353e"/><stop offset=".89" stop-color="#17181d"/><stop offset="1" stop-color="#090a0c"/>
+ </linearGradient>
+ <linearGradient id="keys" x2=".18" y2="1"><stop stop-color="#999aa4"/><stop offset=".6" stop-color="#61636c"/><stop offset="1" stop-color="#35363d"/></linearGradient>
+ <linearGradient id="rim"><stop stop-color="#101116"/><stop offset=".5" stop-color="#60616a"/><stop offset="1" stop-color="#17181d"/></linearGradient>
+ <radialGradient id="ruby" cx=".67" cy=".29" r=".72">
+  <stop stop-color="#ff9b98"/><stop offset=".19" stop-color="#f43b49"/><stop offset=".48" stop-color="#bc1125"/><stop offset=".85" stop-color="#540312"/><stop offset="1" stop-color="#23050a"/>
+ </radialGradient>
+ <radialGradient id="glow"><stop stop-color="white"/><stop offset=".35" stop-color="#ff9b9b"/><stop offset="1" stop-color="#ff2536" stop-opacity="0"/></radialGradient>
+ <radialGradient id="shadow"><stop stop-opacity=".4"/><stop offset="1" stop-opacity="0"/></radialGradient>
+</defs>
+<g transform="translate(52 60) scale(1.05)">
+ <ellipse fill="url(#shadow)" cx="125" cy="154" rx="118" ry="53" transform="rotate(32 125 154)"/>
+ <path fill="#101116" stroke="#42434a" d="M2 77Q-5 45 27 30L78 4Q94 2 104 14Q194 93 208 132C247 209 175 248 132 222L58 179Q34 165 34 144Z"/>
+ <path fill="url(#rim)" d="M34 129L101 135Q131 150 125 214L58 176Q34 163 34 129"/>
+ <path fill="#09090c" stroke="#646570" d="M51 146L93 164L86 184L56 167Z"/>
+ <path stroke="#82838a" stroke-width="2" d="M62 157l-2 7m12-3-2 8m12-4-2 9"/>
+ <path fill="url(#keys)" stroke="#14151a" d="M14 101L53 105Q106 108 115 158Q119 179 96 168L44 146Q32 142 28 127Z"/>
+ <path fill="none" stroke="#191a1f" d="M29 126L49 130M82 140L110 140M54 104Q58 124 68 131"/>
+ <path fill="url(#shell)" d="M2 69Q1 44 25 31L52 16L93 52Q151 44 183 89C223 139 227 182 195 207Q165 232 127 217Q134 116 58 104L55 91L9 89Z"/>
+ <path fill="url(#keys)" stroke="#13141a" d="M53 14L67 6Q91 26 107 51L92 51Z M71 5L80 1Q110 24 128 54L112 51Z"/>
+ <path fill="url(#shell)" d="M82 6Q96 5 104 12Q138 35 164 69L130 54Z"/>
+ <path fill="none" stroke="#c4c5cf" opacity=".6" d="M54 13L66 7L105 49M72 5L80 2L126 53M92 51Q133 47 166 70"/>
+ <path fill="url(#keys)" stroke="#0c0d11" d="M4 78L31 90L27 103L14 100Z M34 91L53 91L54 104L31 103Z"/>
+ <ellipse fill="#08090c" stroke="#42434b" stroke-width="2" cx="46" cy="59" rx="45" ry="34" transform="rotate(-10 46 59)"/>
+ <ellipse fill="url(#ruby)" stroke="url(#keys)" stroke-width="1.6" cx="45" cy="58" rx="34" ry="28"/>
+ <ellipse fill="url(#glow)" cx="34" cy="73" rx="16" ry="14"/>
+ <ellipse fill="url(#glow)" cx="70" cy="62" rx="6" ry="11"/>
+ <path fill="none" stroke="#ffded8" stroke-width="2" stroke-linecap="round" d="M19 46Q35 20 64 38" opacity=".72"/>
+ <path fill="#08090d" d="M46 126L80 133L86 144L52 138Z"/>
+ <path fill="url(#rim)" stroke="#090a0b" d="M51 129Q63 121 78 134L76 140Q56 141 51 129Z"/>
+ <path stroke="#e7e9ed" fill="none" stroke-width="2" d="M52 129Q61 138 77 135"/>
+ <text transform="translate(155 77) rotate(55)" fill="#22242b" font-family="sans-serif" font-size="7" font-weight="bold" letter-spacing="1">ELECOM</text>
+</g>
+<g fill="none" stroke="#8898aa" stroke-width="1.4" stroke-linejoin="round">
+ <path d="M76 158H25M97 162L73 190H26M137 91L97 26H71M157 87L189 26H216M90 180L65 226H32M133 194L169 225V322H125M119 201L91 263H39"/>
+</g>
+<g fill="#fff" stroke="#4a5870" stroke-width="1.6">
+ <circle cx="76" cy="158" r="3.5"/><circle cx="97" cy="162" r="3.5"/>
+ <circle cx="137" cy="91" r="3.5"/><circle cx="157" cy="87" r="3.5"/>
+ <circle cx="90" cy="180" r="3.5"/><circle cx="133" cy="194" r="3.5"/>
+ <circle cx="119" cy="201" r="3.5"/>
+</g>
+</svg>

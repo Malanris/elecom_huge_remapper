@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ELECOM HUGE
+Comment=Настройки трекбола для niri
+Exec="@PREFIX@/bin/elecom-huge"
+Icon=io.local.ElecomHuge
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=Trackball;Mouse;Трекбол;

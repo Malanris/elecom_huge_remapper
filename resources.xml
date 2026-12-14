@@ -1,0 +1,8 @@
+<gresources>
+  <gresource prefix="/io/local/ElecomHuge">
+    <file>model.js</file>
+    <file>backend.js</file>
+    <file>ui.js</file>
+    <file>huge.svg</file>
+  </gresource>
+</gresources>
