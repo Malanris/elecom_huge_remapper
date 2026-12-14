@@ -2,7 +2,24 @@
 
 Приложение GTK 4 на GJS для Getech HUGE TrackBall (056e:011c).
 Для сборки нужны make, glib-compile-resources и desktop-file-validate.
-Для работы нужны GJS, GTK 4, niri и настроенный Input Remapper 2 с запущенной службой.
+Для работы нужны GJS, GTK 4 и niri.
+
+## Установка Input Remapper в Fedora
+
+**Установи Input Remapper 2 перед первым запуском.** Он нужен для переназначения
+кнопок, сочетаний клавиш и свободной прокрутки по двум осям.
+
+```sh
+sudo dnf install input-remapper
+sudo systemctl enable --now input-remapper.service
+systemctl is-active input-remapper.service
+```
+
+Последняя команда должна вывести `active`. При первой установке запусти
+`input-remapper-gtk` от своего пользователя, чтобы создать конфигурацию.
+Затем закрой редактор. Создавать профиль вручную не нужно.
+
+## Сборка и запуск ELECOM HUGE
 
 ```sh
 make test
